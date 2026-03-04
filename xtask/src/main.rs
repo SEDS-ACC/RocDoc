@@ -22,7 +22,8 @@ fn build_workspace(root: &Path, dist: &Path) {
         ("crates/L1", "L1"),
         ("crates/L2", "L2"),
         ("crates/L3", "L3"),
-        ("crates/Team", "Team")
+        ("crates/Team", "Team"),
+        ("crates/IREC", "IREC")
     ];
 
     if dist.exists() { fs::remove_dir_all(dist).ok(); }
